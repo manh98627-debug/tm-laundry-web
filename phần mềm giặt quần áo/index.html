@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phần mềm quản lý giặt quần áo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="images/logo.jpg" alt="Logo TM" class="logo">
+        <h1>DỊCH VỤ GIẶT QUẦN ÁO TẠI NHÀ TM</h1>
+        <p>Đặt giặt đồ online và xem trạng thái đơn hàng một cách nhanh chóng.</p>
+    </header>
+    <nav class="main-nav">
+        <ul class="nav-list">
+            <li><a href="#">Trang chủ</a></li>
+            <li><a href="#about">Về chúng tôi</a></li>
+            <li class="nav-item-dropdown">
+                <a href="#" class="nav-link">Dịch vụ</a>
+                <ul class="dropdown-menu">
+                    <li><a href="#ao">Áo</a></li>
+                    <li><a href="#quan">Quần</a></li>
+                    <li><a href="#ga-giuong">Ga giường</a></li>
+                </ul>
+            </li>
+            <li class="nav-item-dropdown">
+                <a href="#" class="nav-link">Giặt ủi công nghiệp</a>
+                <ul class="dropdown-menu">
+                    <li><a href="#nhahang">Nhà hàng</a></li>
+                    <li><a href="#khachsan">Khách sạn</a></li>
+                    <li><a href="#spa-gym">Spa - Gym</a></li>
+                </ul>
+            </li>
+            <li><a href="#">Liên hệ</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="#" class="btn login">Đăng nhập</a>
+            <a href="#" class="btn signup">Đăng ký</a>
+        </div>
+    </nav>
+    <section class="banner-section">
+        <div class="banner-overlay">
+            <div class="banner-content">
+                <h2>Giặt ủi tận nhà nhanh chóng</h2>
+                <p>Đặt dịch vụ giặt quần áo, chăn ga và giao nhận ngay tại nhà.</p>
+            </div>
+        </div>
+    </section>
+    <section class="process-section">
+        <div class="process-header">
+            <h2>Quy trình thực hiện</h2>
+            <p>6 bước đơn giản từ nhận đồ đến giao trả tại nhà.</p>
+        </div>
+        <div class="process-grid">
+            <article class="process-card">
+                <div class="process-icon">1</div>
+                <p>Đến nhà bạn nhận quần áo</p>
+            </article>
+            <article class="process-card">
+                <div class="process-icon">2</div>
+                <p>Sắp xếp, phân loại quần áo</p>
+            </article>
+            <article class="process-card">
+                <div class="process-icon">3</div>
+                <p>Tiến hành giặt sấy/giặt hấp</p>
+            </article>
+            <article class="process-card">
+                <div class="process-icon">4</div>
+                <p>Làm khô</p>
+            </article>
+            <article class="process-card">
+                <div class="process-icon">5</div>
+                <p>Gấp và đóng gói quần áo</p>
+            </article>
+            <article class="process-card">
+                <div class="process-icon">6</div>
+                <p>Kiểm tra và giao quần áo đến tận nhà bạn</p>
+            </article>
+        </div>
+    </section>
+    <section class="booking-section">
+        <div class="booking-section-header">
+            <h2>Cách đặt giặt ủi tại TM</h2>
+        </div>
+        <div class="booking-grid">
+            <div class="booking-steps">
+                <div class="step-item active" data-step="0">
+                    <span class="step-badge">1</span>
+                    <div>
+                        <strong>Chọn dịch vụ</strong>
+                        <p>Nhấn vào "Giặt ủi" để chọn dịch vụ.</p>
+                    </div>
+                </div>
+                <div class="step-item" data-step="1">
+                    <span class="step-badge">2</span>
+                    <div>
+                        <strong>Nhập thông tin chi tiết</strong>
+                        <p>Chọn thời gian giao và nhận đồ.</p>
+                    </div>
+                </div>
+                <div class="step-item" data-step="2">
+                    <span class="step-badge">3</span>
+                    <div>
+                        <strong>Chọn thời gian</strong>
+                        <p>Mô tả chi tiết công việc và loại giặt.</p>
+                    </div>
+                </div>
+                <div class="step-item" data-step="3">
+                    <span class="step-badge">4</span>
+                    <div>
+                        <strong>Xác nhận và thanh toán</strong>
+                        <p>Xác nhận địa chỉ và phương thức trước khi thanh toán.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="booking-preview">
+                <div class="preview-card">
+                    <div class="preview-image" id="previewImage">📦</div>
+                    <div class="preview-title">Chọn dịch vụ</div>
+                    <p class="preview-text">Chọn dịch vụ giặt ủi phù hợp với quần áo và ga giường của bạn.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="about-container">
+            <h2>Về chúng tôi</h2>
+            <p>TM Laundry – Chuyên cung cấp dịch vụ giặt ủi chuyên nghiệp, cam kết sạch thơm, đúng hẹn và chăm sóc từng sản phẩm bằng quy trình tiêu chuẩn.</p>
+            <p>Tại TM Laundry, chúng tôi mang đến giải pháp giặt ủi chuyên nghiệp với sự chỉn chu trong từng khâu xử lý, giúp khách hàng tiết kiệm thời gian và an tâm về chất lượng.</p>
+            <p>TM Laundry – Đồng hành cùng khách hàng với dịch vụ giặt ủi uy tín, nhanh chóng và tận tâm.</p>
+            <p>Không chỉ là giặt sạch, TM Laundry còn chú trọng giữ form, bảo vệ chất liệu và nâng cao trải nghiệm dịch vụ cho từng khách hàng.</p>
+            <p>TM Laundry hướng đến tiêu chuẩn giặt ủi hiện đại: sạch sẽ, chuyên nghiệp và đúng cam kết.</p>
+        </div>
+    </section>
+
+    <section class="services-section">
+        <div class="services-header">
+            <h2>GIẶT ỦI CÔNG NGHIỆP</h2>
+            <p class="services-sub">NHÀ HÀNG - KHÁCH SẠN - SPA - GYM</p>
+            <hr class="services-rule" />
+        </div>
+        <div class="services-grid">
+            <article class="service-card" id="nhahang">
+                <div class="service-image">
+                    <img src="images/nhahang.jpg" alt="Giặt ủi Nhà Hàng">
+                </div>
+                <div class="service-body">
+                    <div class="service-title">1. Giặt Ủi Công Nghiệp Nhà Hàng</div>
+                    <button class="service-btn">XEM CHI TIẾT ›</button>
+                </div>
+            </article>
+            <article class="service-card" id="khachsan">
+                <div class="service-image">
+                    <img src="images/khachsan.png" alt="Giặt ủi Khách Sạn">
+                </div>
+                <div class="service-body">
+                    <div class="service-title">2. Giặt Ủi Công Nghiệp Khách Sạn</div>
+                    <button class="service-btn">XEM CHI TIẾT ›</button>
+                </div>
+            </article>
+            <article class="service-card" id="spa-gym">
+                <div class="service-image">
+                    <img src="images/spa.webp" alt="Giặt ủi Spa - Gym">
+                </div>
+                <div class="service-body">
+                    <div class="service-title">3. Giặt Ủi Công Nghiệp Spa - Gym</div>
+                    <button class="service-btn">XEM CHI TIẾT ›</button>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <main>
+        <section class="card">
+            <h2>Đặt giặt đồ</h2>
+            <form id="orderForm">
+                <div class="grid grid-2">
+                    <div>
+                        <label for="customerName">Họ và tên</label>
+                        <input type="text" id="customerName" name="customerName" placeholder="Nhập họ tên" required>
+                    </div>
+                    <div>
+                        <label for="phoneNumber">Số điện thoại</label>
+                        <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="0987xxxxxx" required>
+                    </div>
+                </div>
+                <div class="grid grid-2">
+                    <div>
+                        <label for="address">Địa chỉ nhận</label>
+                        <textarea id="address" name="address" rows="2" placeholder="Nhập địa chỉ nhận đồ" required></textarea>
+                    </div>
+                    <div>
+                        <label for="pickUpDate">Ngày nhận hàng</label>
+                        <input type="date" id="pickUpDate" name="pickUpDate" required>
+                    </div>
+                </div>
+                <div class="grid grid-2">
+                    <div>
+                        <label for="clothingType">Loại quần áo</label>
+                        <select id="clothingType" name="clothingType" required>
+                            <option value="">Chọn loại</option>
+                            <option value="Áo">Áo</option>
+                            <option value="Quần">Quần</option>
+                            <option value="Đồ bộ">Đồ bộ</option>
+                            <option value="Chăn ga">Chăn ga</option>
+                            <option value="Khác">Khác</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="quantity">Số lượng (kg/bộ)</label>
+                        <input type="number" id="quantity" name="quantity" min="1" placeholder="1" required>
+                    </div>
+                </div>
+                <div>
+                    <label for="notes">Ghi chú thêm</label>
+                    <textarea id="notes" name="notes" rows="3" placeholder="Ví dụ: giặt nhẹ, ủi, xử lý vết bẩn"></textarea>
+                </div>
+                <div style="margin-top: 18px; text-align: right;">
+                    <button type="submit">Gửi yêu cầu giặt đồ</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>Danh sách đơn hàng</h2>
+            <ul id="orderList" class="order-list">
+                <li class="footer-note">Chưa có đơn hàng. Hãy tạo đơn để xem trạng thái.</li>
+            </ul>
+        </section>
+    </main>
+
+    <script>
+        const orderForm = document.getElementById('orderForm');
+        const orderList = document.getElementById('orderList');
+        const orders = [];
+
+        const statusLabels = {
+            new: 'Mới đặt',
+            'in-progress': 'Đang xử lý',
+            completed: 'Hoàn thành'
+        };
+
+        function createStatusBadge(status) {
+            const span = document.createElement('span');
+            span.className = `status ${status}`;
+            span.textContent = statusLabels[status] || 'Chưa rõ';
+            return span;
+        }
+
+        function renderOrders() {
+            orderList.innerHTML = '';
+            if (orders.length === 0) {
+                const emptyItem = document.createElement('li');
+                emptyItem.className = 'footer-note';
+                emptyItem.textContent = 'Chưa có đơn hàng. Hãy tạo đơn để xem trạng thái.';
+                orderList.appendChild(emptyItem);
+                return;
+            }
+
+            orders.forEach((order, index) => {
+                const item = document.createElement('li');
+                item.className = 'order-item';
+                item.innerHTML = `
+                    <strong>Đơn hàng #${index + 1} - ${order.customerName}</strong>
+                    <div><strong>Địa chỉ:</strong> ${order.address}</div>
+                    <div><strong>Điện thoại:</strong> ${order.phoneNumber}</div>
+                    <div><strong>Ngày nhận:</strong> ${order.pickUpDate}</div>
+                    <div><strong>Loại:</strong> ${order.clothingType}</div>
+                    <div><strong>Số lượng:</strong> ${order.quantity}</div>
+                    <div><strong>Ghi chú:</strong> ${order.notes || 'Không có'}</div>
+                `;
+                item.appendChild(createStatusBadge(order.status));
+
+                const buttonGroup = document.createElement('div');
+                buttonGroup.style.marginTop = '14px';
+                buttonGroup.style.display = 'flex';
+                buttonGroup.style.flexWrap = 'wrap';
+                buttonGroup.style.gap = '10px';
+
+                const inProgressButton = document.createElement('button');
+                inProgressButton.textContent = 'Chuyển Đang xử lý';
+                inProgressButton.style.background = '#2563eb';
+                inProgressButton.onclick = () => updateStatus(index, 'in-progress');
+                inProgressButton.disabled = order.status === 'in-progress';
+
+                const completeButton = document.createElement('button');
+                completeButton.textContent = 'Đánh dấu hoàn thành';
+                completeButton.style.background = '#16a34a';
+                completeButton.onclick = () => updateStatus(index, 'completed');
+                completeButton.disabled = order.status === 'completed';
+
+                buttonGroup.appendChild(inProgressButton);
+                buttonGroup.appendChild(completeButton);
+                item.appendChild(buttonGroup);
+                orderList.appendChild(item);
+            });
+        }
+
+        function updateStatus(index, newStatus) {
+            orders[index].status = newStatus;
+            renderOrders();
+        }
+
+        orderForm.addEventListener('submit', function(event) {
+            event.preventDefault();
+            const formData = new FormData(orderForm);
+            const order = {
+                customerName: formData.get('customerName').trim(),
+                phoneNumber: formData.get('phoneNumber').trim(),
+                address: formData.get('address').trim(),
+                pickUpDate: formData.get('pickUpDate'),
+                clothingType: formData.get('clothingType'),
+                quantity: formData.get('quantity'),
+                notes: formData.get('notes').trim(),
+                status: 'new'
+            };
+            orders.unshift(order);
+            orderForm.reset();
+            renderOrders();
+        });
+
+        const bookingSteps = [
+            {
+                title: 'Chọn dịch vụ',
+                text: 'Chọn dịch vụ giặt ủi phù hợp với quần áo và ga giường của bạn.',
+                status: 'Chờ xác nhận',
+                icon: '🧼'
+            },
+            {
+                title: 'Nhập thông tin chi tiết',
+                text: 'Nhập địa chỉ, thời gian nhận trả và yêu cầu giặt tẩy.',
+                status: 'Đã điền thông tin',
+                icon: '📝'
+            },
+            {
+                title: 'Chọn thời gian',
+                text: 'Lựa chọn khung giờ nhận đồ, xử lý và giao trả theo nhu cầu.',
+                status: 'Đã chọn lịch',
+                icon: '⏰'
+            },
+            {
+                title: 'Xác nhận và thanh toán',
+                text: 'Xác nhận chi tiết đơn hàng và thanh toán trước khi đăng việc.',
+                status: 'Sẵn sàng đăng',
+                icon: '💳'
+            }
+        ];
+
+        const stepItems = document.querySelectorAll('.step-item');
+        const previewImage = document.getElementById('previewImage');
+        const previewTitle = document.querySelector('.preview-title');
+        const previewText = document.querySelector('.preview-text');
+
+        function setBookingStep(index) {
+            stepItems.forEach((item, i) => {
+                item.classList.toggle('active', i === index);
+            });
+            const step = bookingSteps[index];
+            previewImage.textContent = step.icon;
+            previewTitle.textContent = step.title;
+            previewText.textContent = step.text;
+        }
+
+        stepItems.forEach((item, i) => {
+            item.addEventListener('click', () => setBookingStep(i));
+        });
+
+        setBookingStep(0);
+        renderOrders();
+    </script>
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+<div class="footer-logo">
+    <img src="images/logo.jpg" alt="TM Logo" />
+</div>                <p>TM Laundry Service</p>
+                <p>Tân Thới Hiệp, TP. Hồ Chí Minh</p>
+                <p>Mã số doanh nghiệp: 0123456789</p>
+                <p>Đại diện công ty: Bà Đoàn Thị Loan Trinh</p>
+                <p>Điện thoại: 0329 524 618</p>
+                <p>Email: manh98627@tmlaundry.vn</p>
+                <div class="footer-badges">
+                    <a href="#" class="store-badge">App Store</a>
+                    <a href="#" class="store-badge">Google Play</a>
+                </div>
+                <div class="footer-links-sm">
+                    <a href="#">Việt Nam</a>
+                    <a href="#">Hỗ trợ</a>
+                    <a href="#">Liên hệ</a>
+                    <a href="#">Khiếu nại</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>Công ty</h4>
+                <ul>
+                    <li><a href="#">Giới thiệu</a></li>
+                    <li><a href="#">TM</a></li>
+                    <li><a href="#">Thanh toán</a></li>
+                    <li><a href="#">Tuyển dụng</a></li>
+                    <li><a href="#">Chi nhánh</a></li>
+                    <li><a href="#">Kinh nghiệm hay</a></li>
+                    <li><a href="#">Khuyến mãi</a></li>
+                    <li><a href="#">Điều khoản sử dụng</a></li>
+                    <li><a href="#">Chính sách bảo mật</a></li>
+                    <li><a href="#">Câu chuyện người giúp việc</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Dịch vụ</h4>
+                <ul>
+                    <li><a href="#">Giúp việc nhà theo giờ</a></li>
+                    <li><a href="#">Đi chợ</a></li>
+                    <li><a href="#">Chăm sóc người bệnh</a></li>
+                    <li><a href="#">Chăm sóc người cao tuổi</a></li>
+                    <li><a href="#">Tổng vệ sinh</a></li>
+                    <li><a href="#">Vệ sinh máy lạnh</a></li>
+                    <li><a href="#">Nấu ăn gia đình</a></li>
+                    <li><a href="#">Giặt ủi</a></li>
+                    <li><a href="#">TM cho doanh nghiệp</a></li>
+                    <li><a href="#">Dọn dẹp buồng phòng</a></li>
+                    <li><a href="#">Khử khuẩn</a></li>
+                    <li><a href="#">Giặt ghế sofa</a></li>
+                    <li><a href="#">Giặt rèm</a></li>
+                    <li><a href="#">Giặt nệm</a></li>
+                    <li><a href="#">Giặt thảm</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2016 - 2025 TM Laundry Co., Ltd.</p>
+            <div class="footer-social">
+                <span>FOLLOW US</span>
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">YouTube</a>
+                <a href="#">Twitter</a>
+            </div>
+            <div class="footer-badge">
+                <img src="images/bo-cong-thuong.png" alt="Bộ Công Thương" />
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
